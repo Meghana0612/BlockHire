@@ -1,0 +1,27 @@
+
+# Java and Maven
+*.class
+*.log
+target/
+build/
+out/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
